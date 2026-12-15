@@ -167,7 +167,7 @@ jobs:
         if: steps.cf.outputs.ready == 'true'
         run: |
           # TODO(content): Maor's domain, once it is in wrangler.jsonc.
-          base=https://maorshaer.com
+          base=https://maorms.com
           for path in / /projects /cv /llms.txt /robots.txt /sitemap-index.xml /Maor-Matthew-Shaer-QA-Engineer-CV.pdf; do
             test "$(curl -s -o /dev/null -w '%{http_code}' "$base$path")" = 200 || { echo "$path is not 200"; exit 1; }
           done

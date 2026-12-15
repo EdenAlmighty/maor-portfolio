@@ -29,7 +29,7 @@ Decisions:
 | --- | --- |
 | Site name | Maor Matthew Shaer, written the same way everywhere |
 | Title | QA Engineer (not "QA Manual Tester" as on the old Notion page) |
-| Domain | TODO: Maor buys one in his Cloudflare account. Suggested: `maorshaer.com` or `maorshaer.dev`; check availability |
+| Domain | `maorms.com` (decided 2026-12-15), bought in Maor's Cloudflare account |
 | Audience | Hiring managers, QA leads and recruiters, in Israel and remote |
 | Language | English only, at `/`. No Hebrew, so the RTL rules don't apply |
 | Voice | First person singular ("I tested…"), plain and specific, no buzzwords |

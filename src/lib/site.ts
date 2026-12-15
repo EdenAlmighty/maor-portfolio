@@ -1,11 +1,10 @@
 // Maor's details: the single source for the header, footer, title blocks, JSON-LD,
 // llms.txt, security.txt, OG images and the CV. Every fact here is backed by
-// CONTENT-MAP.md. `null` means not known yet: pages show a TODO marker instead.
+// CONTENT-MAP.md. `null` means not known yet: pages leave that piece out.
 
 export const site = {
-  // TODO(content): the real domain once Maor buys it (PLAN.md, Decisions). Every
-  // canonical URL, the sitemap and the JSON-LD are built from this value.
-  url: 'https://maorshaer.com',
+  // Every canonical URL, the sitemap and the JSON-LD are built from this value.
+  url: 'https://maorms.com',
   name: 'Maor Matthew Shaer',
   shortName: 'Maor Shaer',
   initials: 'M. Shaer',

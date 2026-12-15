@@ -20,4 +20,4 @@ User-agent: Google-Extended
 Allow: /
 Disallow: /go/
 
-Sitemap: https://maorshaer.com/sitemap-index.xml
+Sitemap: https://maorms.com/sitemap-index.xml
