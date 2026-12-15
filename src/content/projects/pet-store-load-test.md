@@ -2,7 +2,7 @@
 title: Pet Store load test
 description: 'Practice load test of a demo online shop with Apache JMeter and BlazeMeter: recorded user journeys, KPIs, and a plain-language report.'
 summary: Recorded user journeys, run under load, explained for non-technical readers.
-order: 9
+order: 10
 kind: practice
 types: [performance]
 start: 2025-02

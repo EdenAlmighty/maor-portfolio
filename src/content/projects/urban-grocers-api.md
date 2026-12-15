@@ -2,7 +2,7 @@
 title: Urban Grocers API
 description: 'API testing of a grocery back end: Swagger and apiDoc analysis, a Postman checklist, then automated GET, POST, PUT and DELETE tests in Jest.'
 summary: From reading the API docs to automated tests for every HTTP method.
-order: 4
+order: 5
 featured: true
 kind: bootcamp
 types: [api, automation]

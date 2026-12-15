@@ -2,7 +2,6 @@
 import Base from '../layouts/Base.astro';
 import Actions from '../components/Actions.astro';
 import PageSheet from '../components/PageSheet.astro';
-import Todo from '../components/Todo.astro';
 import { education, history } from '../data/cv';
 import { site } from '../lib/site';
 
@@ -89,11 +88,11 @@ const description =
           </table>
         </section>
 
-        <section aria-labelledby="lang-title">
-          <h2 id="lang-title" class="mp-h3">
-            Languages
-          </h2>
-          {site.languages ? (
+        {site.languages && (
+          <section aria-labelledby="lang-title">
+            <h2 id="lang-title" class="mp-h3">
+              Languages
+            </h2>
             <ul class="mp-about__langs">
               {site.languages.map((l) => (
                 <li>
@@ -101,10 +100,8 @@ const description =
                 </li>
               ))}
             </ul>
-          ) : (
-            <Todo label="Languages Maor speaks, and how well" />
-          )}
-        </section>
+          </section>
+        )}
       </aside>
     </div>
 
@@ -112,12 +109,7 @@ const description =
       <h2 id="next-title" class="mp-h2">
         What I am looking for
       </h2>
-      <p class="mp-lede">
-        {site.rolesWanted ?? 'Open to QA engineer roles.'}
-        {!site.rolesWanted && (
-          <Todo label="Roles: manual, automation or both; level; Israel, remote or both" />
-        )}
-      </p>
+      <p class="mp-lede">{site.rolesWanted ?? 'Open to QA engineer roles.'}</p>
       <Actions path="/about" profiles />
     </section>
   </div>

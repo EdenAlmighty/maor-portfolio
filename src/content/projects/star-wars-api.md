@@ -2,7 +2,7 @@
 title: Star Wars API
 description: 'API testing of the public Star Wars API (SWAPI) in Postman: every resource, search parameters, pagination, test cases and a test report.'
 summary: Every resource of a public API, tested and documented in Postman.
-order: 8
+order: 9
 kind: practice
 types: [api]
 start: 2025-02

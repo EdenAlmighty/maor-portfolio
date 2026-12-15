@@ -1,3 +1,4 @@
+import { readdirSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 import { allPaths } from './pages';
 
@@ -30,7 +31,8 @@ test('every project in the drawing list links somewhere real', async ({ page, re
   const links = await page
     .locator('.mp-list tbody a')
     .evaluateAll((as) => as.map((a) => (a as HTMLAnchorElement).getAttribute('href') ?? ''));
-  expect(links).toHaveLength(11);
+  const files = readdirSync('src/content/projects').filter((f) => f.endsWith('.md'));
+  expect(links).toHaveLength(files.length);
   for (const href of links) {
     if (href.startsWith('#')) {
       await expect(page.locator(href)).toHaveCount(1);

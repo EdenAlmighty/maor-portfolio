@@ -3,6 +3,7 @@ export const allPaths = [
   '/',
   '/projects',
   '/projects/moving-quote-app',
+  '/projects/krunchy',
   '/projects/weather-app',
   '/projects/urban-routes',
   '/projects/urban-grocers-api',

@@ -500,18 +500,6 @@
     color: var(--ink-2);
   }
 
-  /* TODO marker: shows only on previews (src/lib/todo.ts). */
-  .mp-todo {
-    display: inline-block;
-    border: 1px dashed var(--fix);
-    color: var(--fix);
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    font-weight: 600;
-    padding: 0.1rem 0.4rem;
-    line-height: 1.4;
-  }
-
   /* ---------- Footer: a title-block strip ---------- */
   .mp-footer {
     margin-block-start: clamp(4rem, 9vw, 7rem);
@@ -546,16 +534,20 @@
     align-items: center;
     min-height: var(--touch);
   }
+  /* Each link keeps a 44px touch target, but the negative margins take it back to one
+     line of text, so link values sit as close to their label as plain values do. Wrapped
+     links get the difference back as row gap, so their targets never overlap. */
   .mp-footer__links {
     display: flex;
     flex-wrap: wrap;
     column-gap: 1rem;
+    row-gap: calc(var(--touch) - 1.3em);
   }
   .mp-footer__links a {
     display: inline-flex;
     align-items: center;
     min-height: var(--touch);
-    margin-block: -0.6rem;
+    margin-block: calc((1.3em - var(--touch)) / 2);
   }
 
   /* ---------- Phones ---------- */
@@ -565,9 +557,6 @@
     .mp-table thead th,
     .mp-label {
       font-size: 0.75rem;
-    }
-    .mp-footer__links a {
-      margin-block: -0.35rem;
     }
     .mp-footer .mp-tb__cell--email {
       grid-column: 1 / -1;

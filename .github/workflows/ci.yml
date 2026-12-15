@@ -154,11 +154,9 @@ jobs:
       - name: Test report for the site
         if: steps.cf.outputs.ready == 'true'
         run: npm run test-report
-      - name: Build (placeholders left out)
+      - name: Build
         if: steps.cf.outputs.ready == 'true'
         run: npm run build
-        env:
-          PUBLIC_HIDE_TODOS: 'true'
       - name: Database migrations
         if: steps.cf.outputs.ready == 'true'
         run: npm run db:migrate:remote

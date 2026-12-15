@@ -1,7 +1,6 @@
 // Deploys a review preview to Eden's Cloudflare account, as a separate Worker
 // (maor-portfolio-preview on workers.dev), until Maor's own account exists. The preview:
 // - has no D1 database, so /go/ links redirect without counting the click;
-// - keeps the TODO markers visible, so reviewers see what is still missing;
 // - sends X-Robots-Tag: noindex on every response, so search engines skip it.
 // Run: `npm run deploy:preview` (builds first). Never used for the real site.
 import { execSync } from 'node:child_process';

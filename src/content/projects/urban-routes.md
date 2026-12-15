@@ -2,7 +2,7 @@
 title: Urban Routes
 description: 'Manual and automated testing of a ride-ordering web app: UI checks against the designs, payment form tests, Jira bugs, then an end-to-end WebdriverIO suite.'
 summary: 'One app tested twice: by hand first, then with an end-to-end suite.'
-order: 3
+order: 4
 featured: true
 kind: bootcamp
 types: [manual, automation, visual]

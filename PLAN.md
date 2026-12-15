@@ -37,7 +37,7 @@ Decisions:
 | Second action | **Email Maor** (`/go/email`, counted, opens `mailto:`) and LinkedIn |
 | Form | None. No form means no spam, no Turnstile, no lead database and a much shorter privacy page |
 | CV | The `/cv` page is the single source. The PDF is generated from it at build time, so the page and the download never disagree (needs Maor's OK; the alternative is that Maor uploads his own PDF) |
-| Case studies | First-Rate, Weather App, Urban Routes, Urban Grocers API. Seven more projects as cards |
+| Case studies | First-Rate, Krunchy (added 2026-12-15), Weather App, Urban Routes, Urban Grocers API. Seven more projects as cards |
 | Testimonial | One, from Eden as the Weather App's developer, in Eden's own words. No other quotes |
 | Photo | Comes later. The design is built to work without one and has a marked spot for it. No stock or AI-made photos |
 | Phone number | In the CV PDF only. The `/cv` page and the rest of the site don't show it, which keeps it away from search engines and scrapers. The PDF script renders the CV data with the phone line; the page leaves it out |

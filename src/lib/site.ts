@@ -19,8 +19,6 @@ export const site = {
   github: 'https://github.com/Maor87',
   githubHandle: 'Maor87',
   linkedin: 'https://www.linkedin.com/in/maor-matthew-shaer1987/',
-  // This site's own repo: public, so the tests behind /how-this-site-is-tested can be read.
-  repo: 'https://github.com/EdenAlmighty/maor-portfolio',
   cvFile: '/Maor-Matthew-Shaer-QA-Engineer-CV.pdf',
   description:
     'QA engineer in Tel Aviv: manual and automated testing with Playwright, API testing with Postman, JMeter load tests. Projects with code and bug reports.',
@@ -51,7 +49,7 @@ export const site = {
   // creator in JSON-LD (site-seo-geo, "Builder credit").
   builtBy: { name: 'Eden Gilady', url: 'https://edengilady.com' },
   // The date shown in footers and title blocks. Update it when the content changes.
-  updated: '2026-11-20',
+  updated: '2026-12-15',
 } as const;
 
 export const mailto = `mailto:${site.email}?subject=${encodeURIComponent('QA engineer role')}`;

@@ -2,7 +2,7 @@
 title: Weather App
 description: 'Freelance Playwright automation for a weather web app: 32 tests with page objects, desktop and mobile layouts, visual snapshots and 7 bug reports.'
 summary: My first independent automation project, with a developer fixing what I found.
-order: 2
+order: 3
 featured: true
 kind: freelance
 types: [automation, visual, mobile]

@@ -3,7 +3,6 @@ import Base from '../layouts/Base.astro';
 import Actions from '../components/Actions.astro';
 import PageSheet from '../components/PageSheet.astro';
 import { israelDate, report, suiteLabels } from '../lib/report';
-import { site } from '../lib/site';
 
 const gates = [
   {
@@ -94,7 +93,6 @@ const description =
         <h2 id="gates-title" class="mp-h2">
           The gates, in the order they run
         </h2>
-        <a href={site.repo}>The code and the tests</a>
       </div>
       <section class="mp-scroll" tabindex="0" aria-label="Quality gates">
         <table class="mp-table mp-table--stack" role="table">

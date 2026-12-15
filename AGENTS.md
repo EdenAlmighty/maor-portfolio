@@ -65,7 +65,8 @@ scripts/                   checks, OG images, CV PDF, test report, IndexNow
 
 - Every claim comes from `CONTENT-MAP.md` (CV, GitHub, Notion, Drive). Nothing invented:
   no numbers, clients, quotes or skills a source does not show. Missing content is a
-  `TODO(content): …` comment, `null` in `site.ts`, or a `<Todo />` marker.
+  `TODO(content): …` comment or `null` in `site.ts`, and the page leaves that piece out.
+  The site shows no visible TODO markers (it is live).
 - Label every project honestly: freelance, TripleTen bootcamp, practice project or course work.
 - There are no clients: the freelance projects are Maor's own. Never write "client" or name
   the moving company whose site he tested (its GitHub repo keeps its name).

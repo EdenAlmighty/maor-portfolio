@@ -1,35 +1,27 @@
 ---
 // The reference documents of a project: links to its code, bug reports and test
-// documents. A document that is not public yet shows as a TODO, never as a dead link.
+// documents. A document that is not public yet (no href) is left out, never a dead link.
 import Icon from './Icon.astro';
-import Todo from './Todo.astro';
 
 interface Props {
   items: { label: string; href?: string; missing?: string }[];
 }
-const { items } = Astro.props;
+const items = Astro.props.items.filter(
+  (e): e is { label: string; href: string; missing?: string } => Boolean(e.href),
+);
 const host = (href: string) => new URL(href).hostname.replace(/^www\./, '');
 ---
 
 <ul class="mp-evidence">
   {items.map((e) => (
     <li>
-      {e.href ? (
-        <a href={e.href}>
-          <Icon name="doc" />
-          <span>
-            {e.label}
-            <span class="mp-evidence__host">{host(e.href)}</span>
-          </span>
-        </a>
-      ) : (
-        <span class="mp-evidence__missing">
-          <Icon name="doc" />
-          <span>
-            {e.label} <Todo label={e.missing ?? 'link not public yet'} />
-          </span>
+      <a href={e.href}>
+        <Icon name="doc" />
+        <span>
+          {e.label}
+          <span class="mp-evidence__host">{host(e.href)}</span>
         </span>
-      )}
+      </a>
     </li>
   ))}
 </ul>
@@ -46,8 +38,7 @@ const host = (href: string) => new URL(href).hostname.replace(/^www\./, '');
   .mp-evidence li {
     border-block-end: var(--rule) solid var(--line-2);
   }
-  .mp-evidence a,
-  .mp-evidence__missing {
+  .mp-evidence a {
     display: grid;
     grid-template-columns: 1.25rem 1fr;
     gap: 0.75rem;

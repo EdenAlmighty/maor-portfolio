@@ -39,8 +39,8 @@ export const partsList: { skill: string; detail: string; projects: string[] }[] 
   },
   {
     skill: 'Mobile testing',
-    detail: 'Android Studio emulator, slow networks, device logs',
-    projects: ['urban-lunch', 'urban-scooter'],
+    detail: 'a real Samsung phone, Android Studio emulator, slow networks, device logs',
+    projects: ['krunchy', 'urban-lunch', 'urban-scooter'],
   },
   {
     skill: 'SQL and logs',
@@ -50,17 +50,17 @@ export const partsList: { skill: string; detail: string; projects: string[] }[] 
   {
     skill: 'Test design',
     detail: 'boundary values, equivalence classes, positive and negative cases',
-    projects: ['urban-grocers-api', 'urban-scooter', 'urban-routes'],
+    projects: ['krunchy', 'urban-grocers-api', 'urban-scooter', 'urban-routes'],
   },
   {
     skill: 'Test documentation',
     detail: 'test plans, test cases, summary reports',
-    projects: ['moving-quote-app', 'weather-app', 'star-wars-api'],
+    projects: ['moving-quote-app', 'krunchy', 'weather-app', 'star-wars-api'],
   },
   {
     skill: 'Bug reports',
     detail: 'Jira and GitHub Issues, with steps and evidence',
-    projects: ['weather-app', 'moving-quote-app', 'urban-routes'],
+    projects: ['weather-app', 'moving-quote-app', 'krunchy', 'urban-routes'],
   },
   {
     skill: 'Designs as the spec',

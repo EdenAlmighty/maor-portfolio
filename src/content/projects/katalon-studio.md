@@ -2,7 +2,7 @@
 title: Katalon Studio
 description: 'Practice low-code test automation in Katalon Studio: recorded and scripted tests, data-driven runs, Groovy, and command-line execution.'
 summary: Low-code automation on two demo sites, run from the command line.
-order: 10
+order: 11
 kind: practice
 types: [automation]
 start: 2025-04

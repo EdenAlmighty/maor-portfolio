@@ -3,7 +3,6 @@ import Base from '../layouts/Base.astro';
 import Actions from '../components/Actions.astro';
 import PathDrawing from '../components/PathDrawing.astro';
 import ProjectRows from '../components/ProjectRows.astro';
-import Todo from '../components/Todo.astro';
 import Zones from '../components/Zones.astro';
 import Icon from '../components/Icon.astro';
 import { getProjects, projectPath } from '../lib/content';
@@ -90,7 +89,7 @@ const title = `${site.name}, ${site.title} in ${site.locality}`;
     <section class="mp-section" aria-labelledby="work-title">
       <div class="mp-section__head">
         <h2 id="work-title" class="mp-h2">
-          Four projects, checked end to end
+          Five projects, tested and documented
         </h2>
         <a href="/projects">All {projects.length} projects</a>
       </div>
@@ -188,7 +187,7 @@ const title = `${site.name}, ${site.title} in ${site.locality}`;
       </ol>
     </section>
 
-    {site.quote ? (
+    {site.quote && (
       <section class="mp-section" aria-label="What a developer says">
         <blockquote class="mp-quote">
           <p>{site.quote.text}</p>
@@ -197,10 +196,6 @@ const title = `${site.name}, ${site.title} in ${site.locality}`;
           </footer>
         </blockquote>
       </section>
-    ) : (
-      <p class="mp-section">
-        <Todo label="Eden's two-sentence quote about the Weather App (optional; the section is left out until then)" />
-      </p>
     )}
 
     <section class="mp-section" aria-labelledby="inspect-title">
@@ -251,12 +246,7 @@ const title = `${site.name}, ${site.title} in ${site.locality}`;
       <h2 id="close-title" class="mp-h2">
         {site.rolesWanted ?? 'Looking for my next QA engineer role.'}
       </h2>
-      <p class="mp-lede">
-        {site.rolesWanted ? null : (
-          <Todo label="Roles: manual, automation or both; level; Israel, remote or both" />
-        )}
-        The fastest way to know if I fit is my CV, or an email.
-      </p>
+      <p class="mp-lede">The fastest way to know if I fit is my CV, or an email.</p>
       <Actions path="/" profiles />
     </section>
   </div>

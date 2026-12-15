@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-11-20T12:57:30.649Z",
-  "commit": "5724f35",
+  "generatedAt": "2026-12-15T11:56:52.711Z",
+  "commit": "5b6a071",
   "playwright": {
-    "total": 224,
-    "passed": 224,
+    "total": 294,
+    "passed": 294,
     "failed": 0,
-    "pages": 29,
+    "pages": 31,
     "suites": {
-      "a11y": 22,
-      "budget": 22,
-      "cv": 52,
+      "a11y": 24,
+      "budget": 24,
+      "cv": 108,
       "go": 10,
-      "layout": 22,
-      "mobile": 22,
-      "no-js": 22,
-      "seo": 26,
-      "smoke": 26
+      "layout": 24,
+      "mobile": 24,
+      "no-js": 24,
+      "seo": 28,
+      "smoke": 28
     }
   },
   "lighthouse": [

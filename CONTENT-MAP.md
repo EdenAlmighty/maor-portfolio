@@ -65,6 +65,26 @@ listed without a link.
 
 ### Tier 1: full case-study pages
 
+**Krunchy recipe app** (added 2026-12-15) — freelance, Nov–Dec 2026, in progress
+- Source: Maor's project folder "Krunchy Mobile App - QA_Project" (Eden's Downloads zip, 2026-12-15) and
+  GitHub `Maor87/Krunchy-Mobile-App` (public, created 2026-11-25).
+- App: Krunchy, an Android-only recipe app built by Eden Gilady (getkrunchy.com). Version tested: 1.4.0.
+- Work: test plan (signed by Eden), requirements document, 38 test cases with BVA and EVP data,
+  six end-to-end journeys, summary test report (draft). Devices: Samsung Galaxy A54, Android
+  Studio emulator (x86_64, Android 16), HP laptop.
+- Results so far (test-case sheet): 4 passed on the Galaxy A54 (TC-1 phone part, TC-4 Continue
+  with Google, TC-10 cookbook scans up to the four-page limit, TC-38 retest), 23 blocked in full or
+  in part (summary report: 20 emulator-only cases plus the emulator parts of TC-1, TC-20, TC-37),
+  12 not run (including Maestro TC-31, Bruno TC-32/33, JMeter TC-34 to 36).
+- Blocker: the Play Store build closes on startup on the emulator with
+  `couldn't find DSO to load: libreactnative.so`; the build has only arm64 files.
+- Bug: issue #1, a long pasted recipe hides the Import button (exploratory, TC-38, medium). Fixed
+  by Eden on 2026-12-13 and retested as PASS.
+- Proof: GitHub repo + issue #1; Google Sheets test cases (1QCQ8V…), Google Docs test plan
+  (1jMcwT…) and requirements (1K4ZpW…), all public. The summary report is not linked publicly.
+- Planned, not run: Maestro (Java) regression, Bruno API including an access check, JMeter load
+  (50, 100 to 200 users), stress and spike tests, on a test server rather than the live app.
+
 **First-Rate Moving & Storage** — freelance, May–June 2026
 - Not a client (Eden, 2026-11-20): a self-directed freelance project. Maor tested the moving-quote
   web app on firstratemove.com, a New Jersey moving company's live site. The site never says "client"

@@ -2,7 +2,7 @@
 title: Urban Lunch
 description: 'Manual mobile testing of a lunch-ordering Android app on a Pixel 5 emulator: requirements, design layouts, slow networks and Jira bug reports.'
 summary: A mobile test strategy run on an emulator, including poor network conditions.
-order: 6
+order: 7
 kind: bootcamp
 types: [mobile, manual]
 start: 2024-06

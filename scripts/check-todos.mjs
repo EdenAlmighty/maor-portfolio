@@ -1,6 +1,7 @@
 // Lists every TODO left in the site: `TODO(...)` comments in the source and content,
 // and visible TODO markers (the TODO_CLASS class) in the built pages.
-// Set TODO_CLASS to the class Todo.astro renders on this site.
+// The pages no longer render markers (missing content is left out), so the page scan
+// guards against one coming back.
 // `--strict` exits 1 while any remain: the production deploy runs it, so launch
 // is blocked until every TODO is resolved (PLAN.md: never ship placeholder content).
 import { readdir, readFile } from 'node:fs/promises';
@@ -22,8 +23,7 @@ const sourceExt = new Set([
   '.txt',
   '.svg',
 ]);
-// The marker component itself, not a missing piece of content.
-const ignore = new Set([join('src', 'components', 'Todo.astro')]);
+const ignore = new Set();
 
 async function* walk(dir, extensions) {
   for (const entry of await readdir(dir, { withFileTypes: true }).catch(() => [])) {
