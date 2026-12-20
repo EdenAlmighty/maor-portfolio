@@ -110,6 +110,7 @@ const description =
               <div class="mp-cv__row">
                 <h4>
                   <a href={`${site.url}${projectPath(p)}`}>{p.data.title}</a>
+                  {p.data.company && <span class="mp-cv__company"> for {p.data.company}</span>}
                 </h4>
                 <span class="mp-cv__date">{range(p.data.start, p.data.end)}</span>
               </div>
@@ -297,6 +298,9 @@ const description =
   .mp-cv__row h4 a {
     text-decoration: none;
   }
+  .mp-cv__company {
+    font-weight: 400;
+  }
   .mp-cv__row h4 a:hover {
     text-decoration: underline;
   }
@@ -338,7 +342,7 @@ const description =
       line-height: 1.35;
     }
     .mp-cv > * + * {
-      margin-block-start: 0.9rem;
+      margin-block-start: 0.8rem;
     }
     .mp-cv__head {
       padding-block-end: 0.45rem;

@@ -2,7 +2,7 @@
 title: Krunchy recipe app
 description: 'Manual QA of an Android recipe app on a Samsung Galaxy A54: test plan, requirements, 38 test cases, a bug fixed and an emulator blocker traced.'
 summary: A full test plan for a live Android app, run on a real phone. Testing is still in progress.
-order: 2
+order: 1
 featured: true
 kind: freelance
 types: [manual, mobile]

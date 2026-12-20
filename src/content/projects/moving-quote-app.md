@@ -2,13 +2,15 @@
 title: Moving-quote web app
 description: 'Freelance QA for a moving-quote web app: manual and exploratory testing, Playwright, 50 data-driven runs, a JMeter load test and an accessibility check.'
 summary: A full test effort on a live business website, from the test plan to the load test.
-order: 1
+order: 2
 featured: true
 kind: freelance
 types: [manual, automation, api, performance, accessibility, mobile]
 start: 2026-05
 end: 2026-06
 role: QA engineer, sole tester
+# Eden, 2026-12-20: First-Rate hired Maor for this work. Named on the CV; the case study page still leaves it out.
+company: First-Rate Moving & Storage
 tools:
   [
     Playwright,
@@ -22,7 +24,7 @@ tools:
   ]
 result: 50 data-driven form scenarios, a 50-user load test and 2 issues filed
 cv:
-  - 'Automated the quote form in Playwright with a page object: happy path, required fields, links on 4 pages.'
+  - 'Automated the quote form in Playwright with a page object (happy path, required fields, links) in several browsers.'
   - 'Ran 50 data-driven scenarios from one data file, and a 50-user load test in Apache JMeter with a report.'
   - 'Tested by hand, by keyboard only and at phone sizes, and checked API responses and stored data in Bruno.'
 notes:

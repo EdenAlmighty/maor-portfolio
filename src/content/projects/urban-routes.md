@@ -13,6 +13,7 @@ tools: [WebdriverIO, Mocha, JavaScript, Node.js, Jira, Chrome DevTools, GitHub A
 result: Manual test cases and Jira bug reports, then an end-to-end suite that passes in CI
 cv:
   - 'Tested the web app against the design mock-ups, the payment form and a new taxi option; reported bugs in Jira.'
+  - 'Intercepted and changed requests and responses in Chrome DevTools to see how the front end reacts.'
   - 'Automated the ordering flow end to end in WebdriverIO and Mocha with a page object, running in GitHub Actions.'
 notes:
   - 'Compared the car-sharing screens with the design mock-ups: fonts, colours, alignment and responsiveness.'
