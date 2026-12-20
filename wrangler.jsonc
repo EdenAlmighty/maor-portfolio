@@ -14,21 +14,21 @@
     // paths are otherwise answered from the static files.
     "run_worker_first": ["/go/*"],
   },
-  // The domain lives in Maor's Cloudflare account. The account comes from
-  // CLOUDFLARE_ACCOUNT_ID in CI, so no account_id is written here (PLAN.md, handover).
-  "routes": [{ "pattern": "maorms.com", "custom_domain": true }],
+  // The domain (maorms.com) lives in Maor's Cloudflare account. Until launch the Worker is only
+  // on workers.dev; add the route back then: "routes": [{ "pattern": "maorms.com", "custom_domain": true }].
+  // The account comes from Workers Builds (or CLOUDFLARE_ACCOUNT_ID in CI), so no account_id here.
   "workers_dev": true,
   "preview_urls": true,
   "observability": {
     "enabled": true,
   },
-  // /go/ click counts (CV downloads, email, LinkedIn, GitHub). Local D1 works without an
-  // account; the real database_id is created in Maor's account at the handover.
+  // /go/ click counts (CV downloads, email, LinkedIn, GitHub). The database is in Maor's
+  // account, with migrations/0001_clicks.sql already applied.
   "d1_databases": [
     {
       "binding": "DB",
       "database_name": "maor-portfolio",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "b4cc45c1-d475-49fa-a187-5e30dfeec2e6",
       "migrations_dir": "migrations",
     },
   ],
