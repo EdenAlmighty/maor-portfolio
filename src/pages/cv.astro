@@ -153,7 +153,7 @@ const description =
             {practice.map((p, i) => (
               <>
                 <a href={`${site.url}${projectPath(p)}`}>{p.data.title}</a>
-                {` (${p.data.tools.slice(0, 2).join(' and ')}, ${range(p.data.start, p.data.end)})`}
+                {` (${p.data.kind === 'course' ? 'course, ' : ''}${range(p.data.start, p.data.end)})`}
                 {i < practice.length - 1 ? '; ' : '.'}
               </>
             ))}
@@ -324,10 +324,21 @@ const description =
   /* The PDF (scripts/cv-pdf.mjs): one column, compact, one A4 page. These rules sit in
      this scoped block so they outrank the screen rules above. */
   @media print {
+    /* Block layout with margins, not grid gaps: print engines and CV parsers lay it
+       out the same way. */
+    .mp-cv,
+    .mp-cv__body,
+    .mp-cv__item,
+    .mp-cv__skills,
+    .mp-cv__item ul {
+      display: block;
+    }
     .mp-cv {
-      gap: 0.5rem;
       max-inline-size: none;
       line-height: 1.35;
+    }
+    .mp-cv > * + * {
+      margin-block-start: 0.5rem;
     }
     .mp-cv__head {
       padding-block-end: 0.45rem;
@@ -362,18 +373,17 @@ const description =
       margin-block-end: 0.3rem;
       border-block-end: 0.5pt solid var(--line-2);
     }
-    .mp-cv__body {
-      gap: 0.4rem;
+    .mp-cv__body > * + * {
+      margin-block-start: 0.4rem;
     }
-    .mp-cv__skills {
-      gap: 0.05rem;
+    .mp-cv__item > * + * {
+      margin-block-start: 0.05rem;
     }
     .mp-cv__item {
-      gap: 0.05rem;
       break-inside: avoid;
     }
-    .mp-cv__item ul {
-      gap: 0;
+    .mp-cv__summary {
+      max-inline-size: none;
     }
     .mp-cv__gh {
       font-size: 1.05rem;
