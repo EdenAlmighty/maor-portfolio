@@ -49,6 +49,8 @@ for (const path of [...allPaths, '/llms.txt']) {
 // with the same options as scripts/cv-pdf.mjs.
 test('the CV prints on one A4 page', async ({ page }, testInfo) => {
   test.skip(testInfo.project.name !== 'desktop', 'printing is the same on every profile');
+  // A4 less the @page margins (13 mm each side): the width the page is laid out at.
+  await page.setViewportSize({ width: 695, height: 1039 });
   await page.emulateMedia({ media: 'print', colorScheme: 'light' });
   await page.goto('/cv', { waitUntil: 'networkidle' });
   await page.evaluate((phone) => {
@@ -69,5 +71,9 @@ test('the CV prints on one A4 page', async ({ page }, testInfo) => {
     outline: true,
   });
   const pages = pdf.toString('latin1').match(/\/Type\s*\/Page(?!s)/g) ?? [];
-  expect(pages.length).toBe(1);
+  // The height says how much to cut when it fails (A4 less 11 mm margins is 1039 px).
+  const height = await page.evaluate(() =>
+    Math.round(document.querySelector('.mp-cv')?.getBoundingClientRect().height ?? 0),
+  );
+  expect(pages.length, `the CV is ${height} px tall in print`).toBe(1);
 });
