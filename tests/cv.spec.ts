@@ -75,5 +75,6 @@ test('the CV prints on one A4 page', async ({ page }, testInfo) => {
   const height = await page.evaluate(() =>
     Math.round(document.querySelector('.mp-cv')?.getBoundingClientRect().height ?? 0),
   );
+  console.log(`The printed CV is ${height} px tall (a page holds 1039 px).`);
   expect(pages.length, `the CV is ${height} px tall in print`).toBe(1);
 });

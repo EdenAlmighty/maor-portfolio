@@ -2,7 +2,7 @@
 // The CV as a web page. scripts/cv-pdf.mjs prints this page to the PDF that "Download my
 // CV" serves, adding the phone number, which appears on no web page. The printed CV
 // follows the usual rules for applicant tracking systems: one A4 page, one column,
-// standard section names, newest work first, and link text that is the address itself.
+// standard section names and newest work first. LinkedIn and GitHub are short links.
 import Base from '../layouts/Base.astro';
 import Actions from '../components/Actions.astro';
 import { education, history, skills, summary } from '../data/cv';
@@ -56,10 +56,10 @@ const description =
           </li>
           <li data-phone hidden></li>
           <li>
-            <a href={site.linkedin}>{bare(site.linkedin)}</a>
+            <a href={site.linkedin}>LinkedIn</a>
           </li>
           <li>
-            <a href={site.github}>{bare(site.github)}</a>
+            <a href={site.github}>GitHub</a>
           </li>
           <li>
             <a href={site.url}>{bare(site.url)}</a>
@@ -338,7 +338,7 @@ const description =
       line-height: 1.35;
     }
     .mp-cv > * + * {
-      margin-block-start: 0.5rem;
+      margin-block-start: 0.9rem;
     }
     .mp-cv__head {
       padding-block-end: 0.45rem;
@@ -370,11 +370,11 @@ const description =
       font-size: 0.95rem;
       color: var(--ink);
       padding-block: 0 0.1rem;
-      margin-block-end: 0.3rem;
+      margin-block-end: 0.35rem;
       border-block-end: 0.5pt solid var(--line-2);
     }
     .mp-cv__body > * + * {
-      margin-block-start: 0.4rem;
+      margin-block-start: 0.45rem;
     }
     .mp-cv__item > * + * {
       margin-block-start: 0.05rem;
