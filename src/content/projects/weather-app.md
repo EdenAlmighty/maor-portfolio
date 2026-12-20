@@ -11,6 +11,9 @@ end: 2025-06
 role: Automation tester, working with the app's developer, Eden Gilady
 tools: [Playwright, JavaScript, Playwright Inspector, VS Code, Git Bash, GitHub]
 result: 32 Playwright tests and 7 bug reports
+cv:
+  - 'Built 32 Playwright tests with page objects, covering desktop and phone layouts and 4 visual baselines.'
+  - 'Filed 7 bug reports as GitHub issues, including wrong coordinates and time zone for New York City.'
 notes:
   - Wrote the test cases and a test summary report in Google Sheets.
   - 'Built the suite with the page object model: one object per part of the page (city search, main text on desktop and on mobile, coordinates, logo, colour theme), a manager and shared actions.'

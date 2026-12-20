@@ -11,6 +11,8 @@ end: 2024-07
 role: QA tester (TripleTen project)
 tools: [Postman, Jest, Node.js, JavaScript, Swagger, apiDoc, Jira]
 result: A Postman checklist from the docs, then Jest tests for GET, POST, PUT and DELETE
+cv:
+  - 'Built a Postman checklist from the Swagger docs, then automated GET, POST, PUT and DELETE tests in Jest.'
 notes:
   - Read the apiDoc and Swagger documentation (every endpoint, its parameters, data types, return values and methods) and noted where the docs were inconsistent.
   - 'Wrote a checklist from the requirements and the docs: each endpoint does what it says, valid and invalid data, status codes, error handling, response time.'

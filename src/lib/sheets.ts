@@ -3,8 +3,8 @@
 export const sheets = [
   '/',
   '/projects',
-  '/projects/moving-quote-app',
   '/projects/krunchy',
+  '/projects/moving-quote-app',
   '/projects/weather-app',
   '/projects/urban-routes',
   '/projects/urban-grocers-api',

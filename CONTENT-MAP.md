@@ -86,7 +86,9 @@ listed without a link.
   (50, 100 to 200 users), stress and spike tests, on a test server rather than the live app.
 
 **First-Rate Moving & Storage** — freelance, May–June 2026
-- Not a client (Eden, 2026-11-20): a self-directed freelance project. Maor tested the moving-quote
+- Correction (Eden, 2026-12-20): First-Rate hired Maor for this work, so the CV and the case
+  study page name the company (never with the word "client").
+- Earlier note (Eden, 2026-11-20), now corrected: a self-directed freelance project. Maor tested the moving-quote
   web app on firstratemove.com, a New Jersey moving company's live site. The site never says "client"
   and does not name the company.
 - Work: test plan, requirements and test-case documents (Drive). Manual UI and exploratory

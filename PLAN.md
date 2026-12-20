@@ -415,7 +415,7 @@ Pre-launch:
 - [ ] `/go/` counts reach D1; the CV PDF matches `/cv` and is under 200 KB
 - [ ] No TODO markers left (`npm run check:launch`), or Eden accepts the list
 - [ ] Every claim on the site traced to `CONTENT-MAP.md`; every evidence link opens without a login
-- [ ] No page names the moving company or says "client"
+- [ ] No page says "client" (First-Rate Moving & Storage is named: it hired Maor, Eden 2026-12-20)
 - [ ] Maor has read every page and the generated PDF
 - [ ] Rich Results Test passes for home and one case study
 

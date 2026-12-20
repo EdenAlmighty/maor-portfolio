@@ -10,6 +10,8 @@ end: 2024-08
 role: QA tester (TripleTen project)
 tools: [Postman, Android Studio emulator, PostgreSQL, Jira]
 result: Web, mobile and API test cases with bug reports, checked against PostgreSQL
+cv:
+  - "Tested the web order form, the courier's Android app and the API, checking the data against PostgreSQL."
 notes:
   - Tested the order form with equivalence classes and edge values, and the order status page.
   - Wrote positive and negative test cases for the courier app from its design mock-ups, and ran them on an Android Studio emulator.

@@ -4,6 +4,7 @@ import Actions from '../components/Actions.astro';
 import PageSheet from '../components/PageSheet.astro';
 import { education, history } from '../data/cv';
 import { site } from '../lib/site';
+import { formatMonth } from '../lib/content';
 
 const description =
   'Maor Matthew Shaer, QA engineer in Tel Aviv: from caregiving to a TripleTen QA certificate in 2024, then freelance testing projects.';
@@ -71,7 +72,7 @@ const description =
                   {education.title}
                   <span class="mp-about__sub">{education.org}</span>
                 </th>
-                <td class="mp-table__num">{education.dates.replace(' to ', '–')}</td>
+                <td class="mp-table__num">{`${formatMonth(education.start)}–${formatMonth(education.end)}`}</td>
               </tr>
               {history.map((h) => (
                 <tr>

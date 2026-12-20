@@ -2,7 +2,7 @@
 title: Krunchy recipe app
 description: 'Manual QA of an Android recipe app on a Samsung Galaxy A54: test plan, requirements, 38 test cases, a bug fixed and an emulator blocker traced.'
 summary: A full test plan for a live Android app, run on a real phone. Testing is still in progress.
-order: 2
+order: 1
 featured: true
 kind: freelance
 types: [manual, mobile]
@@ -11,6 +11,10 @@ end: 2026-12
 role: QA tester, working with the app's developer, Eden Gilady
 tools: [Samsung Galaxy A54, Android Studio emulator, GitHub Issues, Google Docs and Sheets]
 result: 38 test cases, 1 bug found and fixed, 1 build blocker traced
+cv:
+  - 'Wrote the test plan, the requirements and 38 test cases (boundary values, equivalence classes) for 6 features.'
+  - 'Found by exploring that a long pasted recipe hides the Import button, then retested the fix on a Galaxy A54.'
+  - 'Traced why the build will not start on the Android emulator, and documented the 23 test cases it blocks.'
 notes:
   - Wrote the test plan, the requirements document and 38 test cases, with boundary values and equivalence classes for the inputs.
   - 'Covered six features: sign up and sign in, adding recipes, cooking from a recipe, finding and organizing, sharing, and settings.'

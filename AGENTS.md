@@ -68,8 +68,8 @@ scripts/                   checks, OG images, CV PDF, test report, IndexNow
   `TODO(content): …` comment or `null` in `site.ts`, and the page leaves that piece out.
   The site shows no visible TODO markers (it is live).
 - Label every project honestly: freelance, TripleTen bootcamp, practice project or course work.
-- There are no clients: the freelance projects are Maor's own. Never write "client" or name
-  the moving company whose site he tested (its GitHub repo keeps its name).
+- Never write "client". First-Rate Moving & Storage hired Maor for the moving-quote work
+  (Eden, 2026-12-20): the CV and the case study page name it.
 - No Figma: Maor does not list it as a skill. Say "design mock-ups" or "the designs".
 - The phone number appears only in the CV PDF. `tests/cv.spec.ts` fails if any page shows it.
 - First person, plain, specific. Buttons say exactly what happens. No dash-separated clauses
