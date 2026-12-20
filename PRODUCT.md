@@ -43,8 +43,8 @@ detail: typos, broken links and accessibility bugs on a QA candidate's site coun
 - Phone number appears only inside the CV PDF, never on an HTML page.
 - No photo yet (comes later); the design must not depend on one.
 - No third-party scripts; everything readable with JavaScript off.
-- There are no clients. The freelance projects are Maor's own; the moving company whose site he
-  tested stays unnamed, and no copy says "client".
+- No copy says "client". First-Rate Moving & Storage hired Maor for the moving-quote work
+  (Eden, 2026-12-20), and the site names it.
 
 ## Brand Commitments
 

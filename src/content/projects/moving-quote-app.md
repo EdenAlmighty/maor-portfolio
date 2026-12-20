@@ -1,15 +1,15 @@
 ---
 title: Moving-quote web app
-description: 'Freelance QA for a moving-quote web app: manual and exploratory testing, Playwright, 50 data-driven runs, a JMeter load test and an accessibility check.'
-summary: A full test effort on a live business website, from the test plan to the load test.
+description: "Freelance QA for First-Rate Moving & Storage's quote web app: manual and exploratory testing, Playwright, 50 data-driven runs, JMeter and accessibility."
+summary: A full test effort on First-Rate Moving & Storage's live website, from the test plan to the load test.
 order: 2
 featured: true
 kind: freelance
 types: [manual, automation, api, performance, accessibility, mobile]
 start: 2026-05
 end: 2026-06
-role: QA engineer, sole tester
-# Eden, 2026-12-20: First-Rate hired Maor for this work. Named on the CV; the case study page still leaves it out.
+role: QA engineer for First-Rate Moving & Storage, sole tester
+# Eden, 2026-12-20: First-Rate hired Maor for this work, and the site names it.
 company: First-Rate Moving & Storage
 tools:
   [
@@ -56,7 +56,7 @@ evidence:
     href: https://drive.google.com/drive/folders/1tDqSGB1lDhu6SV1oP9xVLL85HIROQ-th
 ---
 
-The company gets moving quotes through one form on its website, so that form is the business.
+First-Rate Moving & Storage gets moving quotes through one form on its website, so that form is the business.
 I planned the testing around it: what it must accept, what it must refuse, how it behaves on a
 phone, with only a keyboard, and when many people send it at once.
 

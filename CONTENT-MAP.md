@@ -86,8 +86,8 @@ listed without a link.
   (50, 100 to 200 users), stress and spike tests, on a test server rather than the live app.
 
 **First-Rate Moving & Storage** — freelance, May–June 2026
-- Correction (Eden, 2026-12-20): First-Rate hired Maor for this work, so the CV names the company.
-  The case study page still leaves the name out until Eden decides otherwise.
+- Correction (Eden, 2026-12-20): First-Rate hired Maor for this work, so the CV and the case
+  study page name the company (never with the word "client").
 - Earlier note (Eden, 2026-11-20), now corrected: a self-directed freelance project. Maor tested the moving-quote
   web app on firstratemove.com, a New Jersey moving company's live site. The site never says "client"
   and does not name the company.

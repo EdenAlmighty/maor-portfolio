@@ -28,7 +28,7 @@ const projects = defineCollection({
     // The CV's bullets for this project (src/pages/cv.astro): the strongest sourced facts,
     // each opening with a verb. Practice and course work gets none: the CV lists it in one line.
     cv: z.array(z.string()).max(3).default([]),
-    // The business that hired Maor for this freelance work. Shown on the CV only.
+    // The business that hired Maor for this freelance work. Shown on the CV.
     company: z.string().optional(),
     findings: z
       .array(

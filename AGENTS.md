@@ -69,7 +69,7 @@ scripts/                   checks, OG images, CV PDF, test report, IndexNow
   The site shows no visible TODO markers (it is live).
 - Label every project honestly: freelance, TripleTen bootcamp, practice project or course work.
 - Never write "client". First-Rate Moving & Storage hired Maor for the moving-quote work
-  (Eden, 2026-12-20): the CV names it (the `company` field); the case study page does not yet.
+  (Eden, 2026-12-20): the CV and the case study page name it.
 - No Figma: Maor does not list it as a skill. Say "design mock-ups" or "the designs".
 - The phone number appears only in the CV PDF. `tests/cv.spec.ts` fails if any page shows it.
 - First person, plain, specific. Buttons say exactly what happens. No dash-separated clauses
