@@ -25,6 +25,9 @@ const projects = defineCollection({
     // One concrete, sourced result for the project list.
     result: z.string(),
     notes: z.array(z.string()).default([]),
+    // The CV's bullets for this project (src/pages/cv.astro): the strongest sourced facts,
+    // each opening with a verb. Practice and course work gets none: the CV lists it in one line.
+    cv: z.array(z.string()).max(3).default([]),
     findings: z
       .array(
         z.object({ id: z.string(), title: z.string(), href: z.url(), test: z.string().optional() }),

@@ -11,6 +11,9 @@ end: 2024-08
 role: QA tester (TripleTen project)
 tools: [WebdriverIO, Mocha, JavaScript, Node.js, Jira, Chrome DevTools, GitHub Actions]
 result: Manual test cases and Jira bug reports, then an end-to-end suite that passes in CI
+cv:
+  - 'Tested the web app against the design mock-ups, the payment form and a new taxi option; reported bugs in Jira.'
+  - 'Automated the ordering flow end to end in WebdriverIO and Mocha with a page object, running in GitHub Actions.'
 notes:
   - 'Compared the car-sharing screens with the design mock-ups: fonts, colours, alignment and responsiveness.'
   - Tested the payment form with valid and invalid input, edge cases and equivalence classes.

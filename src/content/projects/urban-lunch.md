@@ -10,6 +10,8 @@ end: 2024-06
 role: QA tester (TripleTen project)
 tools: [Android Studio, Pixel 5 emulator, Jira]
 result: A mobile checklist run on a Pixel 5 emulator, with Jira bug reports
+cv:
+  - 'Ran a mobile checklist on a Pixel 5 emulator, including slow and dropped networks, and read device logs.'
 notes:
   - Built the checklist from the requirements and the design layouts.
   - 'Ran it on a Pixel 5 emulator in Android Studio: user journeys, load times, and behaviour on slow or dropped networks.'

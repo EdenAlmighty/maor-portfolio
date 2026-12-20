@@ -21,6 +21,10 @@ tools:
     GitHub Actions,
   ]
 result: 50 data-driven form scenarios, a 50-user load test and 2 issues filed
+cv:
+  - 'Automated the quote form in Playwright with a page object: happy path, required fields, links on 4 pages.'
+  - 'Ran 50 data-driven scenarios from one data file, and a 50-user load test in Apache JMeter with a report.'
+  - 'Tested by hand, by keyboard only and at phone sizes, and checked API responses and stored data in Bruno.'
 notes:
   - Wrote the test plan and the requirements document, then the test cases in Google Sheets.
   - Checked layouts, alignment and the logo across screen resolutions against the requirements.
