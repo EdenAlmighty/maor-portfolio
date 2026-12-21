@@ -6,6 +6,17 @@ import { education, history } from '../data/cv';
 import { site } from '../lib/site';
 import { formatMonth } from '../lib/content';
 
+// Maor's photo (sent by Eden, 2026-12-21): WebP at quality 90 in three widths, no metadata.
+// Cropped to 4:5 from the original; regenerate all three files if the photo changes.
+const photoWidths = [400, 640, 960];
+const photoFile = (w: number) => `/images/maor-matthew-shaer-${w}w.webp`;
+const photo = {
+  src: photoFile(640),
+  srcset: photoWidths.map((w) => `${photoFile(w)} ${w}w`).join(', '),
+  width: 640,
+  height: 800,
+};
+
 const description =
   'Maor Matthew Shaer, QA engineer in Tel Aviv: from caregiving to a TripleTen QA certificate in 2024, then freelance testing projects.';
 ---
@@ -33,6 +44,24 @@ const description =
 
   <div class="mp-wrap">
     <div class="mp-about">
+      <figure class="mp-about__photo">
+        <img
+          src={photo.src}
+          srcset={photo.srcset}
+          sizes="(min-width: 60.0625rem) min(30vw, 28rem), min(20rem, calc(100vw - 2rem))"
+          width={photo.width}
+          height={photo.height}
+          alt={`${site.name}, smiling, in a navy polo shirt in an open-plan office.`}
+          decoding="async"
+        />
+        <figcaption>
+          <span class="mp-tb__label">Photo</span>
+          <span class="mp-about__caption">
+            {site.name}, {site.locality}
+          </span>
+        </figcaption>
+      </figure>
+
       <section class="mp-prose mp-about__story" aria-labelledby="path-title">
         <h2 id="path-title" class="mp-h2">
           The path
@@ -124,8 +153,37 @@ const description =
     row-gap: 3rem;
     padding-block-start: clamp(2rem, 5vw, 4rem);
   }
+  /* Wide screens: the photo heads the side column and the story runs beside both. */
+  .mp-about {
+    grid-template-rows: auto 1fr;
+  }
+  .mp-about__photo {
+    grid-column: 6 / span 3;
+    grid-row: 1;
+    margin: 0;
+    border: var(--rule) solid var(--line);
+    background: var(--paper);
+  }
+  .mp-about__photo img {
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    background: var(--paper-2);
+  }
+  .mp-about__photo figcaption {
+    border-block-start: var(--rule) solid var(--line);
+    padding: 0.45rem 0.65rem 0.5rem;
+  }
+  .mp-about__caption {
+    display: block;
+    font-weight: 700;
+    line-height: 1.3;
+  }
   .mp-about__story {
     grid-column: 1 / span 5;
+    grid-row: 1 / span 2;
     font-size: 1.125rem;
   }
   .mp-about__story h2 {
@@ -133,6 +191,7 @@ const description =
   }
   .mp-about__aside {
     grid-column: 6 / span 3;
+    grid-row: 2;
     display: grid;
     gap: 2.5rem;
     align-content: start;
@@ -150,9 +209,18 @@ const description =
     padding-inline-start: 1.1rem;
   }
   @media (max-width: 60rem) {
+    .mp-about {
+      grid-template-rows: none;
+    }
+    .mp-about__photo,
     .mp-about__story,
     .mp-about__aside {
       grid-column: 1 / -1;
+      grid-row: auto;
+    }
+    .mp-about__photo {
+      inline-size: 100%;
+      max-inline-size: 20rem;
     }
   }
   .mp-endsheet {

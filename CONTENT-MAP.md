@@ -22,6 +22,7 @@ Rule for the build: the site states only what one of these sources backs up. Any
 | Notion portfolio | thoracic-echinodon-ed7.notion.site/… | given | The new site replaces it. After launch, update the links in the CV, GitHub bio and README |
 | Discord | maor_matthew_shaer | GitHub README | Leave it off the site |
 | Education | QA Engineering Certificate, TripleTen Israel, Mar–Aug 2024 | CV | |
+| Photo | Maor, in an office | Eden, 2026-12-21 | About page only, as `public/images/maor-matthew-shaer-*.webp` |
 | Front-end background | 13 HTML/CSS/JS repos, 2023 (Vercel) | GitHub | Supports "I understand how the code I test is built". Mention in one line on About; no project cards |
 
 ## 2. Positioning, in Maor's own words

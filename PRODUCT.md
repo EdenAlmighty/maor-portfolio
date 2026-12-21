@@ -41,7 +41,7 @@ detail: typos, broken links and accessibility bugs on a QA candidate's site coun
 
 - English only. No contact form; actions are Download CV (`/go/cv`) and Email (`/go/email`).
 - Phone number appears only inside the CV PDF, never on an HTML page.
-- No photo yet (comes later); the design must not depend on one.
+- One photo of Maor, on the About page only (Eden, 2026-12-21); no other page depends on it.
 - No third-party scripts; everything readable with JavaScript off.
 - No copy says "client". First-Rate Moving & Storage hired Maor for the moving-quote work
   (Eden, 2026-12-20), and the site names it.

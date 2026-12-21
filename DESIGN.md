@@ -80,6 +80,8 @@ One family with two voices, self-hosted, Latin subset, SIL OFL (`public/fonts/OF
   label. No table scrolls sideways on a phone.
 - **Touch targets**: every link or button that is not inside a sentence is at least 44px tall
   (`tests/mobile.spec.ts`). On phones the closing buttons are full width.
+- **Photo** (About only): framed by a 1px rule like a drawing detail, 4:5, with a title-block
+  style caption. WebP in three widths with `srcset` and fixed width and height (no shift).
 - **Notes** (`.mp-notes`): numbered general notes for method steps.
 - **Buttons**: primary is solid ink; ghost is outlined. Hover fills both with highlighter.
 

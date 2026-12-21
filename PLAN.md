@@ -39,7 +39,7 @@ Decisions:
 | CV | The `/cv` page is the single source. The PDF is generated from it at build time, so the page and the download never disagree (needs Maor's OK; the alternative is that Maor uploads his own PDF) |
 | Case studies | First-Rate, Krunchy (added 2026-12-15), Weather App, Urban Routes, Urban Grocers API. Seven more projects as cards |
 | Testimonial | One, from Eden as the Weather App's developer, in Eden's own words. No other quotes |
-| Photo | Comes later. The design is built to work without one and has a marked spot for it. No stock or AI-made photos |
+| Photo | On the About page, at the head of the side column (Eden sent it on 2026-12-21). WebP files in `public/images/`. No stock or AI-made photos |
 | Phone number | In the CV PDF only. The `/cv` page and the rest of the site don't show it, which keeps it away from search engines and scrapers. The PDF script renders the CV data with the phone line; the page leaves it out |
 | GitHub | Built in Eden's account (`EdenAlmighty/maor-portfolio`, public), then transferred to Maor's account (`Maor87`) when the site is done |
 | Cloudflare | Maor's own account, set up later. Until then there is no Cloudflare deploy: see "Building before Cloudflare exists" below |
@@ -52,7 +52,7 @@ Still needed before Gate 1:
 - [ ] Maor: the languages he speaks, and how well
 - [ ] Maor: the moving-quote project was self-directed, not for a client (decided 2026-11-20), so the company stays unnamed. Confirm whether the JMeter load test on its live site had the owner's OK
 - [x] Phone number: CV PDF only
-- [x] Photo: later; design without it for now
+- [x] Photo: on the About page (2026-12-21)
 - [x] GitHub: Eden's account first, transferred to Maor at the end
 - [x] Cloudflare: Maor's account, later
 - [ ] Maor: the CV corrections in `CONTENT-MAP.md` §6 ("Uber Routes" → Urban Routes, one name for the taxi app, CSV vs JSON, First-Rate dates), the First-Rate data-driven script pushed to GitHub, and the Star Wars API Drive folder made public
