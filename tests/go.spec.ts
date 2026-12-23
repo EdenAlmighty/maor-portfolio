@@ -8,6 +8,7 @@ const targets: [string, RegExp][] = [
   ['email', /^mailto:/],
   ['linkedin', /^https:\/\/www\.linkedin\.com\//],
   ['github', /^https:\/\/github\.com\//],
+  ['upwork', /^https:\/\/www\.upwork\.com\/freelancers\//],
 ];
 
 for (const [target, location] of targets) {

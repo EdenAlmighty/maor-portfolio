@@ -1,4 +1,4 @@
-// GET /go/cv, /go/email, /go/linkedin, /go/github: count the click in D1, then redirect.
+// GET /go/cv, /go/email, /go/linkedin, /go/github, /go/upwork: count the click in D1, then redirect.
 // Never indexed; links to it carry rel="nofollow". No personal data is stored.
 
 import type { APIRoute } from 'astro';

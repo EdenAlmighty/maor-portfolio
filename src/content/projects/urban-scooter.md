@@ -2,7 +2,7 @@
 title: Urban Scooter
 description: "Manual testing of a scooter delivery service: web order form, order status page, the courier's Android app, and its API and database."
 summary: Web, Android and API testing of one delivery service, checked against its database.
-order: 6
+order: 9
 kind: bootcamp
 types: [manual, mobile, api, database]
 start: 2024-08

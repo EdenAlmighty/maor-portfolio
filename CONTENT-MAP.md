@@ -19,6 +19,7 @@ Rule for the build: the site states only what one of these sources backs up. Any
 | Phone | +972 50-217-2419 | CV, Notion | **Ask:** show it on the site? It stays in the CV PDF either way |
 | GitHub | https://github.com/Maor87 | given | |
 | LinkedIn | https://www.linkedin.com/in/maor-matthew-shaer1987/ | given | |
+| Upwork | https://www.upwork.com/freelancers/~01dc124d1b94745850 | Eden, 2026-12-23 | Opens without a login (checked 2026-12-23). Home, About and footer; not on the CV |
 | Notion portfolio | thoracic-echinodon-ed7.notion.site/… | given | The new site replaces it. After launch, update the links in the CV, GitHub bio and README |
 | Discord | maor_matthew_shaer | GitHub README | Leave it off the site |
 | Education | QA Engineering Certificate, TripleTen Israel, Mar–Aug 2024 | CV | |
@@ -70,21 +71,33 @@ listed without a link.
 - Source: Maor's project folder "Krunchy Mobile App - QA_Project" (Eden's Downloads zip, 2026-12-15) and
   GitHub `Maor87/Krunchy-Mobile-App` (public, created 2026-11-25).
 - App: Krunchy, an Android-only recipe app built by Eden Gilady (getkrunchy.com). Version tested: 1.4.0.
-- Work: test plan (signed by Eden), requirements document, 38 test cases with BVA and EVP data,
-  six end-to-end journeys, summary test report (draft). Devices: Samsung Galaxy A54, Android
-  Studio emulator (x86_64, Android 16), HP laptop.
-- Results so far (test-case sheet): 4 passed on the Galaxy A54 (TC-1 phone part, TC-4 Continue
-  with Google, TC-10 cookbook scans up to the four-page limit, TC-38 retest), 23 blocked in full or
-  in part (summary report: 20 emulator-only cases plus the emulator parts of TC-1, TC-20, TC-37),
-  12 not run (including Maestro TC-31, Bruno TC-32/33, JMeter TC-34 to 36).
+- Work: test plan (signed by Eden), requirements document, 40 test cases with BVA and EVP data (TC-1 to
+  TC-37 and Exploratory Testing 1 to 3), six end-to-end journeys, summary test report (draft).
+  Devices: Samsung Galaxy A54, Android Studio emulator (x86_64, Android 16), HP laptop.
+- Results (test-case sheet, read 2026-12-23), 40 in total:
+  - 8 passed: TC-4, 10, 11, 16, 28, 29, 30 and Exploratory 1 (retest).
+  - 4 failed in full or in part, each with an issue: TC-27 (Airplane mode), TC-31 (collection
+    settings), Exploratory 2 and 3.
+  - 23 blocked in full or in part by the emulator: TC-1 (its phone part passed), 2, 3, 5 to 9, 12 to
+    15, 17 to 26, 37.
+  - 5 not run: TC-32 to 36 (Bruno and JMeter).
 - Blocker: the Play Store build closes on startup on the emulator with
   `couldn't find DSO to load: libreactnative.so`; the build has only arm64 files.
-- Bug: issue #1, a long pasted recipe hides the Import button (exploratory, TC-38, medium). Fixed
-  by Eden on 2026-12-13 and retested as PASS.
-- Proof: GitHub repo + issue #1; Google Sheets test cases (1QCQ8V…), Google Docs test plan
+- Maestro (repo folder `maestro/`, added 2026-12-23): 8 regression tests for TC-31, run on the Galaxy
+  A54 on 2026-12-23. 7 passed (01 to 06, 08), 1 failed (07, issue #5). The commit was written with
+  Claude Code, so the site says Maor "ran" the tests, not that he wrote them.
+- Bugs, all on GitHub (state read 2026-12-23):
+  - #1 long pasted recipe hides the Import button. Fixed 2026-12-13, retested as PASS, closed.
+  - #2 Airplane mode shows only some recipes (TC-27). Open. Eden, 2026-12-16: reading offline is on
+    purpose, loading only some recipes was a bug and is fixed. Not retested in the sheet.
+  - #3 "Paste a link" shows no input (Exploratory 2). Open. Eden, 2026-12-16: fixed. Not retested.
+  - #4 keyboard covers the notes box (Exploratory 3). Open. Eden, 2026-12-16: should be fixed. Not
+    retested.
+  - #5 collection settings show "Leave collection" to the owner (TC-31). Open, reported 2026-12-23.
+- Proof: GitHub repo and issues; Google Sheets test cases (1QCQ8V…), Google Docs test plan
   (1jMcwT…) and requirements (1K4ZpW…), all public. The summary report is not linked publicly.
-- Planned, not run: Maestro (Java) regression, Bruno API including an access check, JMeter load
-  (50, 100 to 200 users), stress and spike tests, on a test server rather than the live app.
+- Planned, not run: Bruno API including an access check, JMeter load (50, 100 to 200 users), stress
+  and spike tests, on a test server rather than the live app.
 
 **First-Rate Moving & Storage** — freelance, May–June 2026
 - Correction (Eden, 2026-12-20): First-Rate hired Maor for this work, so the CV and the case
@@ -134,6 +147,20 @@ listed without a link.
 - Postman collection built from the Swagger docs, then automated in Jest: GET, POST, PUT and DELETE
   handlers. Boundary values, equivalence classes, SOAP and XML requests.
 - Proof: `Maor87/hm07-qa-us` (4 test files, CI workflow); checklist and bug-report folders in Drive.
+
+**Listed on their own since 2026-12-23.** Maor's Notion page counts 8 TripleTen projects; the site had
+merged three of them into the two case studies above. Maor and Eden asked for all 8, so these are
+cards too (`partOf` in the project file), each saying which case study also covers it. The CV
+still lists the case study only.
+
+| Notion name | On the site | Source |
+| --- | --- | --- |
+| Aero Taxi booking feature | Aero Taxi booking | Sheet 1Wm8Xa…: 3 test cases, 3 failed (screen turns blue). Jira ATBF-1 to 3, created 16 Apr 2024 |
+| Taxi Routes Test Automation | Urban Routes test automation | `Maor87/hm08-qa-us`: 11 tests in `createAnOrder.e2e.js`. Aug 2024 |
+| Grocers Store Test Automation | Urban Grocers test automation | `Maor87/hm07-qa-us`: 4 tests, one per method. Jul 2024 |
+
+GitHub shows no workflow runs for hm08 to a visitor on 2026-12-23 (the last one known was in Mar
+2026), so the site says the suite is set up in GitHub Actions, not that it passes.
 
 ### Tier 2: project cards (a short summary and links, no page of their own)
 

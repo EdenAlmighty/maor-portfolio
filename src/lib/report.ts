@@ -38,6 +38,6 @@ export const suiteLabels: Record<string, string> = {
 
   budget: 'Font files and font bytes each page really downloads',
   mobile: 'On a phone: no table scrolls sideways, every standalone link is 44 px tall',
-  go: 'Click counting redirects: CV, email, LinkedIn, GitHub',
+  go: 'Click counting redirects: CV, email, LinkedIn, GitHub, Upwork',
   cv: 'The CV PDF is served, and the phone number appears on no web page',
 };

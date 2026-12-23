@@ -92,13 +92,13 @@ const cells = [
             <h2 id="findings-title" class="mp-h2 mp-case__h">
               Defects I reported
             </h2>
-            <section class="mp-scroll" tabindex="0" aria-label="Revision table: defects reported">
+            <section class="mp-scroll" tabindex="0" aria-label="Table of defects">
               <table class="mp-table mp-findings mp-table--stack" role="table">
-                <caption class="mp-visually-hidden">Revision table: defects reported</caption>
+                <caption class="mp-visually-hidden">Table of defects</caption>
                 <thead role="rowgroup">
                   <tr role="row">
                     <th role="columnheader" scope="col">
-                      Rev
+                      No.
                     </th>
                     <th role="columnheader" scope="col">
                       Defect
@@ -134,7 +134,7 @@ const cells = [
 
       <aside class="mp-case__aside" aria-labelledby="evidence-title">
         <h2 id="evidence-title" class="mp-h3">
-          Reference documents
+          See the work
         </h2>
         <Evidence items={d.evidence} />
         <h2 class="mp-h3">Tools</h2>
@@ -149,7 +149,7 @@ const cells = [
     <nav class="mp-pager" aria-label="Case studies">
       {prev ? (
         <a href={`/projects/${prev.id}`} rel="prev">
-          <span class="mp-label">Previous sheet</span>
+          <span class="mp-label">Previous case study</span>
           <span>{prev.data.title}</span>
         </a>
       ) : (
@@ -157,7 +157,7 @@ const cells = [
       )}
       {next ? (
         <a href={`/projects/${next.id}`} rel="next">
-          <span class="mp-label">Next sheet</span>
+          <span class="mp-label">Next case study</span>
           <span>{next.data.title}</span>
         </a>
       ) : (

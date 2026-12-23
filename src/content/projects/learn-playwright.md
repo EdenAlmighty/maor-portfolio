@@ -2,7 +2,7 @@
 title: Learning Playwright
 description: 'Course work from a Udemy Playwright course: locators, assertions, the page object model, Codegen, and API tests checked against Postman.'
 summary: The Playwright fundamentals, from locators to API tests.
-order: 12
+order: 15
 kind: course
 types: [automation, api]
 start: 2025-05

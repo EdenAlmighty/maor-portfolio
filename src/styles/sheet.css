@@ -513,7 +513,8 @@
     border: 0;
     border-block-start: var(--rule) solid var(--line);
   }
-  .mp-footer .mp-tb__cell--email {
+  .mp-footer .mp-tb__cell--email,
+  .mp-footer .mp-tb__cell--profiles {
     grid-column: span 2;
   }
   .mp-footer .mp-tb__cell {
@@ -558,7 +559,8 @@
     .mp-label {
       font-size: 0.75rem;
     }
-    .mp-footer .mp-tb__cell--email {
+    .mp-footer .mp-tb__cell--email,
+    .mp-footer .mp-tb__cell--profiles {
       grid-column: 1 / -1;
     }
 

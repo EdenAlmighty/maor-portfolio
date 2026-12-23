@@ -34,10 +34,10 @@ Decisions:
 | Language | English only, at `/`. No Hebrew, so the RTL rules don't apply |
 | Voice | First person singular ("I tested…"), plain and specific, no buzzwords |
 | Primary action | **Download CV** (`/go/cv`, counted) |
-| Second action | **Email Maor** (`/go/email`, counted, opens `mailto:`) and LinkedIn |
+| Second action | **Email Maor** (`/go/email`, counted, opens `mailto:`), LinkedIn, GitHub and Upwork |
 | Form | None. No form means no spam, no Turnstile, no lead database and a much shorter privacy page |
 | CV | The `/cv` page is the single source. The PDF is generated from it at build time, so the page and the download never disagree (needs Maor's OK; the alternative is that Maor uploads his own PDF) |
-| Case studies | First-Rate, Krunchy (added 2026-12-15), Weather App, Urban Routes, Urban Grocers API. Seven more projects as cards |
+| Case studies | First-Rate, Krunchy (added 2026-12-15), Weather App, Urban Routes, Urban Grocers API. Ten more projects as cards (three of them belong to a case study, `partOf`) |
 | Testimonial | One, from Eden as the Weather App's developer, in Eden's own words. No other quotes |
 | Photo | On the About page, at the head of the side column (Eden sent it on 2026-12-21). WebP files in `public/images/`. No stock or AI-made photos |
 | Phone number | In the CV PDF only. The `/cv` page and the rest of the site don't show it, which keeps it away from search engines and scrapers. The PDF script renders the CV data with the phone line; the page leaves it out |
@@ -311,7 +311,7 @@ paint (the edengilady.com method); screenshots in AVIF with fixed sizes, lazy be
 | Page views, Web Vitals | Cloudflare Web Analytics | Cloudflare dashboard |
 | CV download | `/go/cv` logs time, page, referrer host to D1, then redirects to the PDF | D1 (`npm run clicks` prints a summary) |
 | Email click | `/go/email` → `mailto:` | D1 |
-| LinkedIn / GitHub click | `/go/linkedin`, `/go/github` | D1 |
+| LinkedIn / GitHub / Upwork click | `/go/linkedin`, `/go/github`, `/go/upwork` (needs migration 0002) | D1 |
 | AI assistant referral | Referrer host (chatgpt.com, claude.ai, perplexity.ai, gemini.google.com) | D1 |
 
 No IP addresses, no user agents, no cookies.

@@ -2,7 +2,7 @@
 title: Taxi database and logs
 description: 'Database and log testing for a Chicago taxi data set: SQL queries on a remote server and command-line analysis of 400 and 500 error logs.'
 summary: SQL queries and command-line log analysis on a remote server.
-order: 8
+order: 11
 kind: bootcamp
 types: [database]
 start: 2024-06

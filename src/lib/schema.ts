@@ -19,7 +19,7 @@ export function personNode() {
       addressLocality: site.locality,
       addressCountry: site.countryCode,
     },
-    sameAs: [site.github, site.linkedin],
+    sameAs: [site.github, site.linkedin, site.upwork],
     knowsAbout: site.knowsAbout,
     alumniOf: { '@type': 'EducationalOrganization', name: 'TripleTen' },
     hasCredential: {

@@ -4,11 +4,19 @@ import Actions from '../../components/Actions.astro';
 import Evidence from '../../components/Evidence.astro';
 import PageSheet from '../../components/PageSheet.astro';
 import { kindLabels, testingTypes, typeLabels } from '../../lib/labels';
-import { formatRange, getProjects } from '../../lib/content';
+import { formatRange, getProjects, projectPath, type Project } from '../../lib/content';
 import { site } from '../../lib/site';
 
 const projects = await getProjects();
 const notes = projects.filter((p) => !p.data.featured);
+const byId = new Map(projects.map((p) => [p.id, p]));
+/** The case study that also covers this project. A wrong id fails the build. */
+const parentOf = (p: Project) => {
+  if (!p.data.partOf) return null;
+  const parent = byId.get(p.data.partOf);
+  if (!parent?.data.featured) throw new Error(`${p.id}: no case study "${p.data.partOf}"`);
+  return parent;
+};
 const counts = testingTypes
   .map((t) => ({ t, n: projects.filter((p) => p.data.types.includes(t)).length }))
   .filter((c) => c.n > 0);
@@ -32,8 +40,8 @@ const description = `${projects.length} QA projects: freelance projects, TripleT
     ]}
   >
     <p class="mp-lede">
-      Every project I have tested, newest freelance work first. Each one says what kind of work it
-      was: freelance, TripleTen bootcamp, a practice project or course work.
+      Freelance work comes first, newest at the top. Every project is labelled for what it was:
+      freelance, TripleTen bootcamp, practice or course work.
     </p>
     <ul class="mp-legend" aria-label="Projects by testing type">
       {counts.map((c) => (
@@ -48,13 +56,13 @@ const description = `${projects.length} QA projects: freelance projects, TripleT
     <section class="mp-section" aria-labelledby="list-title">
       <div class="mp-section__head">
         <h2 id="list-title" class="mp-h2">
-          Drawing list
+          All projects
         </h2>
-        <p class="mp-muted">Case studies have their own sheet; the rest are described below.</p>
+        <p class="mp-muted">Case studies have their own page. The rest are described below.</p>
       </div>
-      <section class="mp-scroll" tabindex="0" aria-label="All projects">
+      <section class="mp-scroll" tabindex="0" aria-label="Table of projects">
         <table class="mp-table mp-list mp-table--stack" role="table">
-          <caption class="mp-visually-hidden">All projects</caption>
+          <caption class="mp-visually-hidden">Table of projects</caption>
           <thead role="rowgroup">
             <tr role="row">
               <th role="columnheader" scope="col" class="mp-table__num">
@@ -86,6 +94,9 @@ const description = `${projects.length} QA projects: freelance projects, TripleT
                 <th role="rowheader" scope="row">
                   <a href={p.data.featured ? `/projects/${p.id}` : `#${p.id}`}>{p.data.title}</a>
                   {p.data.featured && <span class="mp-list__case">Case study</span>}
+                  {parentOf(p) && (
+                    <span class="mp-list__case">Part of {parentOf(p)?.data.title}</span>
+                  )}
                 </th>
                 <td role="cell" data-label="Kind">
                   {kindLabels[p.data.kind]}
@@ -131,6 +142,15 @@ const description = `${projects.length} QA projects: freelance projects, TripleT
             </header>
             <div class="mp-pnote__body">
               <p>{p.data.summary}</p>
+              {[parentOf(p)].map(
+                (parent) =>
+                  parent && (
+                    <p class="mp-muted">
+                      This project is also covered in the{' '}
+                      <a href={projectPath(parent)}>{parent.data.title}</a> case study.
+                    </p>
+                  ),
+              )}
               <ol class="mp-notes">
                 {p.data.notes.map((n) => (
                   <li>{n}</li>
@@ -144,7 +164,7 @@ const description = `${projects.length} QA projects: freelance projects, TripleT
     </section>
 
     <section class="mp-sheet mp-endsheet" aria-label="Contact">
-      <p class="mp-h3">Want the short version? It is all on one page in my CV.</p>
+      <p class="mp-h3">Want the short version? My CV is one page.</p>
       <Actions path="/projects" />
     </section>
   </div>
@@ -211,10 +231,10 @@ const description = `${projects.length} QA projects: freelance projects, TripleT
     min-inline-size: 13rem;
   }
   .mp-list th[scope='row'] a {
-    display: inline-flex;
-    align-items: center;
-    min-height: var(--touch);
-    margin-block: -0.6rem;
+    /* A 44px target around one line; a title that wraps keeps its label clear below it. */
+    display: inline-block;
+    padding-block: 0.7rem;
+    margin-block: -0.7rem;
   }
   .mp-list__case {
     display: block;
