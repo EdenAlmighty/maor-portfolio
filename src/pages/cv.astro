@@ -14,7 +14,8 @@ const projects = await getProjects();
 const newestFirst = (list: Project[]) =>
   [...list].sort((a, b) => b.data.end.localeCompare(a.data.end) || a.data.order - b.data.order);
 const freelance = newestFirst(projects.filter((p) => p.data.kind === 'freelance'));
-const bootcamp = newestFirst(projects.filter((p) => p.data.kind === 'bootcamp'));
+// A project that belongs to a case study is covered by that case study's bullets.
+const bootcamp = newestFirst(projects.filter((p) => p.data.kind === 'bootcamp' && !p.data.partOf));
 const practice = newestFirst(
   projects.filter((p) => p.data.kind === 'practice' || p.data.kind === 'course'),
 );

@@ -2,7 +2,7 @@
 title: Urban Grocers API
 description: 'API testing of a grocery back end: Swagger and apiDoc analysis, a Postman checklist, then automated GET, POST, PUT and DELETE tests in Jest.'
 summary: From reading the API docs to automated tests for every HTTP method.
-order: 5
+order: 7
 featured: true
 kind: bootcamp
 types: [api, automation]
@@ -36,5 +36,5 @@ Urban Grocers is a warehouse back end with no screens to click: everything is a 
 response. I started where a developer would, with the API documentation, and turned it into a
 checklist before sending a single request.
 
-The checklist became a Postman collection with assertions, and then plain code: Jest tests
-that create, read, change and delete warehouse items and check every answer the server gives.
+The checklist became a Postman collection with assertions, and then plain code: four Jest tests
+that list the warehouses, check a delivery cost, change an order and delete a product kit.

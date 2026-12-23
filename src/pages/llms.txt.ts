@@ -39,7 +39,7 @@ export const GET: APIRoute = async () => {
     `- [CV](${url('/cv')}) and [CV as PDF](${url(site.cvFile)})`,
     `- [About ${site.name}](${url('/about')})`,
     `- [How this site is tested](${url('/how-this-site-is-tested')})`,
-    `- [GitHub](${site.github}) and [LinkedIn](${site.linkedin})`,
+    `- [GitHub](${site.github}), [LinkedIn](${site.linkedin}) and [Upwork](${site.upwork})`,
     '',
     '## Optional',
     '',

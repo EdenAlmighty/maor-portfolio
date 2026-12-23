@@ -6,7 +6,7 @@ import { goFrom, site } from '../lib/site';
 
 interface Props {
   path: string;
-  /** Show LinkedIn and GitHub as plain links after the buttons. */
+  /** Show LinkedIn, GitHub and Upwork as plain links after the buttons. */
   profiles?: boolean;
 }
 const { path, profiles = false } = Astro.props;
@@ -29,6 +29,9 @@ const { path, profiles = false } = Astro.props;
       <a href={goFrom('github', path)} rel="nofollow">
         GitHub <span class="mp-mono">@{site.githubHandle}</span>
       </a>
+      <a href={goFrom('upwork', path)} rel="nofollow">
+        Upwork
+      </a>
     </p>
   )}
 </div>
@@ -42,7 +45,8 @@ const { path, profiles = false } = Astro.props;
   }
   .mp-actions__profiles {
     display: flex;
-    gap: 1.25rem;
+    flex-wrap: wrap;
+    gap: 0 1.25rem;
     margin-inline-start: 0.5rem;
   }
   /* Flex drops the space between the label and the handle, so the gap provides it. */
