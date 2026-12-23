@@ -231,10 +231,10 @@ const description = `${projects.length} QA projects: freelance projects, TripleT
     min-inline-size: 13rem;
   }
   .mp-list th[scope='row'] a {
-    display: inline-flex;
-    align-items: center;
-    min-height: var(--touch);
-    margin-block: -0.6rem;
+    /* A 44px target around one line; a title that wraps keeps its label clear below it. */
+    display: inline-block;
+    padding-block: 0.7rem;
+    margin-block: -0.7rem;
   }
   .mp-list__case {
     display: block;
